@@ -1,0 +1,13 @@
+{
+  "name": "chromex-install-site",
+  "version": "1.0.0",
+  "description": "Splash and install page for Prime Health Chrome extension",
+  "private": true,
+  "scripts": {
+    "copy-assets": "mkdir -p assets/css/fonts assets/js && cp node_modules/bootstrap/dist/css/bootstrap.min.css assets/css/ && cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js assets/js/ && cp node_modules/bootstrap-icons/font/bootstrap-icons.min.css assets/css/ && cp node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2 node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff assets/css/fonts/"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.13.1"
+  }
+}

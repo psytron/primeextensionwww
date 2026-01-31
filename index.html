@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Prime Health — Convenient AI extension to automate electronic health record functions.">
+  <title>Prime Health — Install | Chrome Extension</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+  <style>
+    :root {
+      --chromex-bg: #0f0e17;
+      --chromex-panel: #1a1a2e;
+      --chromex-accent: #ff4dae;
+      --chromex-text: #e8e8e8;
+      --chromex-muted: #888;
+      --chromex-title: #fff;
+      --chromex-card-heading: #fff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --chromex-bg: #fff;
+        --chromex-panel: #f5f5f5;
+        --chromex-text: #1a1a1a;
+        --chromex-muted: #555;
+        --chromex-title: #1a1a1a;
+        --chromex-card-heading: #1a1a1a;
+      }
+    }
+    body {
+      background: var(--chromex-bg);
+      color: var(--chromex-text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .splash-wrap {
+      min-height: 100vh;
+      padding: 2rem 0;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .splash-left {
+      padding-right: 2.5rem;
+    }
+    .splash-header {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .splash-header .logo {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+      flex-shrink: 0;
+      display: block;
+    }
+    .splash-left .brand-title {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--chromex-title);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    .splash-left h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--chromex-title);
+      margin-bottom: 0.5rem;
+    }
+    .splash-left .lead {
+      color: var(--chromex-title);
+      font-size: 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+    .splash-left .badge-open {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(46, 204, 113, 0.2);
+      color: #2ecc71;
+      padding: 0.35rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .feature-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.5rem 0;
+      color: var(--chromex-text);
+    }
+    .feature-list .bi {
+      color: var(--chromex-accent);
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+    .download-col {
+      padding-left: 1.5rem;
+      padding-top: 8.5rem; /* align top of card below left column logo + title */
+    }
+    .download-card {
+      background: var(--chromex-panel);
+      border: 1px solid rgba(255, 77, 174, 0.35);
+      border-radius: 20px;
+      padding: 1.5rem;
+      position: sticky;
+      top: 2rem;
+    }
+    .download-card h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: var(--chromex-card-heading);
+    }
+    .download-card .btn {
+      border-radius: 12px;
+      font-weight: 600;
+      padding: 0.65rem 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .download-card .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 14px rgba(255, 77, 174, 0.35);
+    }
+    .download-card .btn-chrome {
+      background: var(--chromex-accent);
+      border-color: var(--chromex-accent);
+      color: #1a1a2e;
+    }
+    .download-card .btn-chrome:hover {
+      background: #ff6bbe;
+      border-color: #ff6bbe;
+      color: #1a1a2e;
+    }
+    .download-card .link-list {
+      margin-top: 1rem;
+    }
+    .download-card .link-list a {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--chromex-muted);
+      text-decoration: none;
+      padding: 0.4rem 0;
+      border-radius: 8px;
+      transition: color 0.15s, background 0.15s;
+    }
+    .download-card .link-list a:hover {
+      color: var(--chromex-accent);
+      background: rgba(255, 77, 174, 0.08);
+    }
+    .download-card .link-list .bi {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container splash-wrap">
+    <div class="row align-items-start">
+      <div class="col-lg-8 splash-left">
+        <div class="splash-header">
+          <img src="img/medlogo.png" alt="Prime Health" class="logo">
+          <h1 class="brand-title">Prime Health</h1>
+        </div>
+        <p class="lead">AI extension to automate electronic health record functions.</p>
+        <ul class="feature-list">
+          <li><i class="bi bi-puzzle"></i> Works on every website</li>
+          <li><i class="bi bi-lightning"></i> Quick menu from the toolbar</li>
+          <li><i class="bi bi-link-45deg"></i> LinkR — get the current page link</li>
+          <li><i class="bi bi-cloud-arrow-down"></i> Cloud X — copy URL to clipboard</li>
+          <li><i class="bi bi-gear"></i> Settings &amp; status at a glance</li>
+        </ul>
+      </div>
+      <div class="col-lg-4 download-col">
+        <aside class="download-card">
+          <h2><i class="bi bi-download me-2"></i>Get Prime Health</h2>
+          <a href="#" class="btn btn-chrome w-100 mb-2" id="install-chrome">
+            <i class="bi bi-browser-chrome"></i>
+            Add to Chrome
+          </a>
+          <p class="small text-muted mb-0 mt-2">Free · No account required</p>
+          <a href="downloads/prime-health-extension.zip" download="prime-health-extension.zip" class="btn btn-chrome w-100 mb-2">
+            <i class="bi bi-download"></i>
+            Developer download (.zip)
+          </a>
+          <p class="small text-muted mb-0 mt-2">This is the development version of the extension. Use for latest features.</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('install-chrome').addEventListener('click', function(e) {
+      e.preventDefault();
+      var url = 'https://chrome.google.com/webstore/detail/YOUR_EXTENSION_ID';
+      if (window.chrome && chrome.runtime && chrome.runtime.id) {
+        url = 'https://chrome.google.com/webstore';
+      }
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
