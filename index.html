@@ -100,8 +100,9 @@
     }
     .feature-list li {
       display: flex;
-      align-items: center;
-      gap: 0.75rem;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.35rem;
       padding: 0.5rem 0;
       color: var(--chromex-text);
     }
@@ -184,24 +185,22 @@
         </div>
         <p class="lead">AI extension to automate electronic health record functions.</p>
         <ul class="feature-list">
-          <li><i class="bi bi-puzzle"></i> Works on every website</li>
-          <li><i class="bi bi-lightning"></i> Quick menu from the toolbar</li>
-          <li><i class="bi bi-link-45deg"></i> LinkR — get the current page link</li>
-          <li><i class="bi bi-cloud-arrow-down"></i> Cloud X — copy URL to clipboard</li>
+          <li><i class="bi bi-puzzle"></i> Step 1 install browser extension. This creates a client-side mini-gui which triggers functions in the existing EHR session.  </li>
+          <li><i class="bi bi-lightning"></i>Step 2  Visit the Sandbox EHR environment and log in with provided password to test out functions on pre-generated collections </li>
           <li><i class="bi bi-gear"></i> Settings &amp; status at a glance</li>
         </ul>
       </div>
       <div class="col-lg-4 download-col">
         <aside class="download-card">
-          <h2><i class="bi bi-download me-2"></i>Get Prime Health</h2>
+          <h2><i class="bi bi-download me-2"></i>Install Extension</h2>
           <a href="#" class="btn btn-chrome w-100 mb-2" id="install-chrome">
             <i class="bi bi-browser-chrome"></i>
             Add to Chrome
           </a>
-          <p class="small text-muted mb-0 mt-2">Free · No account required</p>
+          <p class="small mt-2">Latest working version will be packaged as archive</p>
           <a href="downloads/prime-health-extension.zip" download="prime-health-extension.zip" class="btn btn-chrome w-100 mb-2">
             <i class="bi bi-download"></i>
-            Developer download (.zip)
+            Developer (.zip)
           </a>
           <p class="small text-muted mb-0 mt-2">This is the development version of the extension. Use for latest features.</p>
         </aside>
